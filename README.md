@@ -1,4 +1,4 @@
-# Duralux - CRM Admin & Dashboard HTML Template
+# delta - CRM Admin & Dashboard HTML Template
 #### Preview
 
  - [Demo](https://themewagon.github.io/Duralux-admin/)
